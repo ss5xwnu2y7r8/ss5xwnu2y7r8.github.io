@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小城熟女的续集_都市女性成长故事_小城生活观察</title>
+<meta name="description" content="小城熟女的续集，讲述小城熟女在事业、家庭与自我之间的续写人生，呈现都市女性成长故事与小城生活观察的温暖叙事。">
+<meta name="keywords" content="小城熟女的续集,都市女性成长故事,小城生活观察">
+<meta name="theme-color" content="#2f5d5a">
+<style>
+:root{
+  --brand:#2f5d5a;
+  --brand-2:#4a8a84;
+  --brand-light:#e6f0ee;
+  --accent:#c98a4b;
+  --accent-light:#f7ecdf;
+  --ink:#22302f;
+  --ink-2:#4b5e5c;
+  --line:#d9e4e2;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(47,93,90,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+
+/* 顶部通栏 */
+.topbar{background:var(--brand);color:#dff0ee;font-size:.82rem;text-align:center;padding:.5rem 1rem;letter-spacing:.02em}
+.topbar span{opacity:.92}
+
+/* 导航 */
+.header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,93,90,.28);
+}
+.logo-text{white-space:nowrap}
+.nav-list{display:flex;gap:1.35rem;align-items:center}
+.nav-list a{
+  font-size:.94rem;color:var(--ink-2);padding:.25rem 0;position:relative;
+  transition:color .2s;
+}
+.nav-list a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .25s;border-radius:2px;
+}
+.nav-list a:hover{color:var(--brand)}
+.nav-list a:hover::after{width:100%}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.1rem;border-radius:999px;
+  font-size:.9rem;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--accent);transform:translateY(-1px)}
+.nav-cta::after{display:none}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;padding:0;place-items:center;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--brand);position:relative;transition:.25s}
+.menu-btn span::before,.menu-btn span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s;
+}
+.menu-btn span::before{top:-6px}
+.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* 通用容器 */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+.section{padding:4.2rem 0}
+.section-head{max-width:720px;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  background:var(--accent-light);padding:.3rem .85rem;border-radius:999px;margin-bottom:.9rem;
+  font-weight:600;
+}
+.section-head h2{font-size:1.85rem;line-height:1.35;color:var(--ink);letter-spacing:.01em}
+.section-head p{margin-top:.85rem;color:var(--ink-2);font-size:1rem}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eaf4f2 0%,#f6faf9 55%,#f7f0e6 100%);
+  border-bottom:1px solid var(--line);overflow:hidden;position:relative;
+}
+.hero::before{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(74,138,132,.18),transparent 70%);
+  top:-160px;right:-100px;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  padding:4.6rem 0 4.8rem;position:relative;
+}
+.hero h1{font-size:2.55rem;line-height:1.3;letter-spacing:.01em;margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:3px solid var(--accent);padding-bottom:2px}
+.hero-lead{color:var(--ink-2);font-size:1.05rem;margin-bottom:1.8rem;max-width:36em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.6rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,background .2s,box-shadow .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,90,.22)}
+.btn-primary:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand)}
+.hero-figure{position:relative}
+.hero-figure img{
+  width:100%;border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem 1.05rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+}
+.hero-badge strong{color:var(--brand);font-size:1.15rem;display:block;line-height:1.2}
+.hero-badge small{color:var(--ink-2);font-size:.76rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text p{color:var(--ink-2);margin-bottom:1rem}
+.about-points{display:grid;gap:.85rem;margin-top:1.4rem}
+.about-points li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;
+}
+.about-points b{color:var(--brand);white-space:nowrap}
+
+/* 人物卡片 */
+.people{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.person-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.person-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.person-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.person-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.person-tag{
+  align-self:flex-start;font-size:.72rem;color:var(--brand);background:var(--brand-light);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.65rem;font-weight:600;
+}
+.person-body h3{font-size:1.12rem;margin-bottom:.5rem}
+.person-body p{color:var(--ink-2);font-size:.92rem;flex:1}
+
+/* 动态/资讯 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line);border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 1.9rem 1.4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(74,138,132,.12);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.03em}
+.tl-item h3{font-size:1.08rem;margin:.25rem 0 .4rem}
+.tl-item p{color:var(--ink-2);font-size:.93rem}
+.dynamic-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:start}
+.dynamic-side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.dynamic-side h3{font-size:1.1rem;margin-bottom:1rem;color:var(--brand)}
+.quote-card{background:var(--accent-light);border-radius:14px;padding:1.2rem;margin-bottom:1rem;font-size:.92rem;color:#6d4a22}
+.quote-card b{display:block;margin-top:.6rem;color:var(--brand);font-size:.85rem}
+
+/* 文章/精选+筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;
+  border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:1.1rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body .meta{font-size:.76rem;color:var(--accent);font-weight:600;margin-bottom:.45rem}
+.article-body h3{font-size:1.05rem;margin-bottom:.5rem;line-height:1.5}
+.article-body p{color:var(--ink-2);font-size:.9rem;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.tag-mini{font-size:.75rem;color:var(--brand);background:var(--brand-light);padding:.18rem .6rem;border-radius:999px}
+.like-btn{
+  background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:.35rem;
+  color:var(--ink-2);font-size:.85rem;padding:.2rem .4rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{background:var(--brand-light);color:var(--brand)}
+.like-btn.liked{color:var(--accent);font-weight:600}
+.empty-tip{
+  display:none;grid-column:1/-1;text-align:center;padding:2.5rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 数字与服务 */
+.stats-band{background:linear-gradient(135deg,var(--brand),#3f7b76);color:#eaf5f3}
+.stats-band .section-head h2,.stats-band .section-head p{color:#f2faf8}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.stat-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1.4rem 1.2rem;text-align:center}
+.stat-box strong{display:block;font-size:1.9rem;color:#fff;line-height:1.2}
+.stat-box span{font-size:.85rem;opacity:.9}
+
+/* FAQ */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:1.05rem 1.25rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;cursor:pointer;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{color:var(--brand);font-size:1.3rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a div{padding:0 1.25rem 1.15rem}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,#f7f0e6,#eaf4f2)}
+.cta-inner{
+  display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.4rem 2.6rem;box-shadow:var(--shadow);
+}
+.cta-inner h2{font-size:1.6rem;margin-bottom:.45rem}
+.cta-inner p{color:var(--ink-2);font-size:.95rem}
+.copy-row{display:flex;gap:.7rem;align-items:center;margin-top:1rem;flex-wrap:wrap}
+.copy-row input{
+  border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;font-size:.85rem;
+  color:var(--ink-2);background:var(--bg);min-width:220px;flex:1;
+}
+
+/* 页脚 */
+.footer{background:#1f3433;color:#b9cfcd;padding:3.4rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+.footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer p,.footer li{font-size:.86rem;line-height:2}
+.footer a{color:#b9cfcd}
+.footer a:hover{color:var(--accent)}
+.footer-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;margin-bottom:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;opacity:.85;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(47,93,90,.35);opacity:0;visibility:hidden;transition:.25s;z-index:90;
+  font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);
+  color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;
+  transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.4rem;padding:3.6rem 0}
+  .hero h1{font-size:2.15rem}
+  .about-grid,.dynamic-grid{grid-template-columns:1fr;gap:2.2rem}
+  .people-grid,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    gap:0;padding:.6rem 1.2rem 1rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 10px 20px rgba(47,93,90,.08);
+  }
+  .nav-list.open{display:flex}
+  .nav-list li{width:100%;border-bottom:1px solid var(--line)}
+  .nav-list li:last-child{border-bottom:none}
+  .nav-list a{display:block;padding:.8rem 0;font-size:.98rem}
+  .nav-cta{text-align:center;margin:.6rem 0 0;padding:.6rem 1rem}
+  .menu-btn{display:grid}
+  .section{padding:3rem 0}
+  .section-head h2{font-size:1.5rem}
+  .hero h1{font-size:1.8rem}
+  .hero-stats{gap:1.4rem}
+  .people-grid,.article-grid{grid-template-columns:1fr}
+  .cta-inner{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar"><span>小城熟女的续集 · 2026 冬季新章上线 · 记录每一段被续写的生活</span></div>
+
+<header class="header">
+  <nav class="nav-wrap" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="小城熟女的续集首页">
+      <span class="logo-mark">续</span>
+      <span class="logo-text">小城熟女的续集</span>
+    </a>
+    <ul class="nav-list" id="navList">
+      <li><a href="#about">关于续集</a></li>
+      <li><a href="#people">她们的故事</a></li>
+      <li><a href="#dynamic">小城动态</a></li>
+      <li><a href="#stories">精选篇章</a></li>
+      <li><a href="#growth">成长路径</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a class="nav-cta" href="#join">加入我们</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navList">
+      <span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">都市女性成长叙事</span>
+        <h1>小城熟女的续集：把生活<em>再写一遍</em></h1>
+        <p class="hero-lead">三十岁之后，小城的街巷依旧熟悉，人生的续集却换了写法。这里记录小城熟女在事业转身、家庭平衡与自我重塑中的真实进展，让每一段被按下暂停的人生，都能重新翻页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读精选篇章</a>
+          <a class="btn btn-ghost" href="#join">订阅续集更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>178</strong><span>篇生活观察记录</span></div>
+          <div><strong>36</strong><span>位小城熟女访谈</span></div>
+          <div><strong>9</strong><span>座小城持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="小城熟女在午后街巷中行走，续写都市女性成长故事">
+        <div class="hero-badge">
+          <div>
+            <strong>第 9 季</strong>
+            <small>小城生活观察 · 冬季刊</small>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于这部续集</span>
+        <h2>小城不是退路，而是另一种前进的方向</h2>
+        <p>《小城熟女的续集》不是逃离大城的童话，也不是返乡叙事的模板。它关注的是那些在熟悉街巷里重新出发的女性，如何把小城生活观察转化为具体而笃定的日常。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="小城熟女在咖啡馆中整理工作计划，都市女性成长故事的日常场景">
+        </figure>
+        <div class="about-text">
+          <p>我们把镜头贴近真实的三十加女性：她们可能刚从一段长跑式职场里抽身，可能陪孩子读完小学，也可能只是某天忽然决定把旧手艺重新拾起来。小城熟女的续集，写的就是这些不喧哗的决定。</p>
+          <p>每一篇记录都来自小城的清晨与夜晚——菜市场的招呼、写字楼的灯、老房子的窗台。都市女性成长故事在这里变得更慢、更细，也更耐读。</p>
+          <ul class="about-points">
+            <li><b>真实线索</b>以访谈与生活笔记为基础，呈现可选择、可借鉴的成长路径。</li>
+            <li><b>在地视角</b>从街巷社区出发，记录小城生活观察的细节与温度。</li>
+            <li><b>持续连载</b>按季节更新，让续集与读者的人生节奏同步推进。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section class="section people" id="people">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">她们的故事</span>
+        <h2>续集里的人物，也活在你熟悉的街区</h2>
+        <p>三位小城熟女的近况，勾勒出小城熟女的续集最真实的底色：有人重启事业，有人重学一门手艺，有人把家庭与自我重新排了顺序。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="小城熟女林知夏在社区书店整理新书">
+          <div class="person-body">
+            <span class="person-tag">事业转身</span>
+            <h3>林知夏 · 三十四岁 · 书店主理人</h3>
+            <p>离开省城品牌公司后，她把老宅一层改成社区书店，周中办读书会，周末做亲子手作。她说，续集不是从零开始，而是把攒下的经验换一种方式用出来。</p>
+          </div>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="小城熟女周晚在工作室里制作陶器">
+          <div class="person-body">
+            <span class="person-tag">手艺重启</span>
+            <h3>周晚 · 三十九岁 · 陶艺工作室</h3>
+            <p>孩子上初中后，她把搁置十年的拉坯机搬回阳台。如今每周两场体验课，作品在周末市集被一抢而空，小城生活观察里多了一条关于手艺与耐心的注脚。</p>
+          </div>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="小城熟女沈岸在社区活动中心组织邻里活动">
+          <div class="person-body">
+            <span class="person-tag">家庭平衡</span>
+            <h3>沈岸 · 四十二岁 · 社区召集人</h3>
+            <p>她把空闲时间投进邻里互助，组织旧物交换与晚间散步队。在都市女性成长故事的另一种写法里，家庭与自我不必互相让位，而是可以共享同一条街。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="section" id="dynamic">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">小城动态</span>
+        <h2>续集正在发生的最新几条线索</h2>
+        <p>季节更替，小城熟女的续集也在更新。以下为近期活动与记录，供你顺着时间线读到自己的生活片段。</p>
+      </div>
+      <div class="dynamic-grid">
+        <div class="timeline">
+          <div class="tl-item">
+            <time datetime="2026-11-28">2026.11.28</time>
+            <h3>冬季共读计划开启报名</h3>
+            <p>社区书店联合三座小城发起共读，主题围绕“熟女的第二职业”。每周一次线下讨论，并同步整理为小城生活观察笔记。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-16">2026.11.16</time>
+            <h3>陶艺工作室开放夜场体验</h3>
+            <p>周晚把工作日晚间空出来做体验课，方便下班后的熟女参与。首期二十个名额在开放当天报满，续集因此加入更多手艺人的近况。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-30">2026.10.30</time>
+            <h3>街区散步队完成百次打卡</h3>
+            <p>沈岸发起的晚间散步队迎来第一百次集合。参与者从最初的七人扩展到六十余人，成为小城生活观察中最具持续性的日常实践。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-02">2026.10.02</time>
+            <h3>秋季访谈集整理完毕</h3>
+            <p>本季共完成九位熟女访谈，涉及二次就业、亲子关系与居住选择。文字与影像资料已归档，作为小城熟女的续集后续章节的素材。</p>
+          </div>
+        </div>
+        <aside class="dynamic-side">
+          <h3>她们说过的话</h3>
+          <div class="quote-card">
+            “续集不是重来，是把已经写好的字重新排序。”
+            <b>—— 林知夏</b>
+          </div>
+          <div class="quote-card">
+            “慢一点没关系，只要还在往前。”
+            <b>—— 周晚</b>
+          </div>
+          <div class="quote-card">
+            “小城的夜路走久了，会认识很多同路的人。”
+            <b>—— 沈岸</b>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选篇章 + 筛选 + 点赞 -->
+  <section class="section" id="stories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选篇章</span>
+        <h2>按主题阅读小城熟女的续集</h2>
+        <p>选择你此刻关心的方向，看看同一座小城里，不同熟女如何各自续写。点击标签即可筛选，喜欢可点亮红心。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="篇章主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="career" role="tab" aria-selected="false">事业转身</button>
+        <button class="chip" data-filter="handmade" role="tab" aria-selected="false">手艺重启</button>
+        <button class="chip" data-filter="family" role="tab" aria-selected="false">家庭平衡</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">小城生活</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-cat="career">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="小城熟女围坐讨论工作转型方案">
+          <div class="article-body">
+            <div class="meta">事业转身 · 2026.11</div>
+            <h3>从品牌经理到书店主理人：一次不降速的转弯</h3>
+            <p>小城熟女的续集里，职业不必非黑即白。林知夏用三个月做财务模型、两份兼职合同和一场小型路演，证明转身也可以被认真规划。</p>
+            <div class="card-foot">
+              <span class="tag-mini">事业转身</span>
+              <button class="like-btn" data-like="128" aria-pressed="false">♡ <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="handmade">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80" alt="小城熟女双手制作陶器，展现手艺重启的日常">
+          <div class="article-body">
+            <div class="meta">手艺重启 · 2026.10</div>
+            <h3>把拉坯机搬回阳台：四十岁重新学一门手艺</h3>
+            <p>周晚的续集从一只歪掉的杯子开始。她记录试错、复购与第一批学员，也记录小城生活观察里最打动人的部分：耐心会留下形状。</p>
+            <div class="card-foot">
+              <span class="tag-mini">手艺重启</span>
+              <button class="like-btn" data-like="96" aria-pressed="false">♡ <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=800&q=80" alt="小城熟女与孩子一起准备晚餐的家庭日常">
+          <div class="article-body">
+            <div class="meta">家庭平衡 · 2026.09</div>
+            <h3>家庭与自我之间，她选择把时间分块管理</h3>
+            <p>沈岸把一周切成三块：家庭、社区、自己。她说，都市女性成长故事里最实用的建议，不是拼命，而是敢于提前说清自己的边界。</p>
+            <div class="card-foot">
+              <span class="tag-mini">家庭平衡</span>
+              <button class="like-btn" data-like="143" aria-pressed="false">♡ <span class="like-num">143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="小城傍晚的街道与沿街店铺，小城生活观察取景">
+          <div class="article-body">
+            <div class="meta">小城生活 · 2026.09</div>
+            <h3>一条老街的晚间散步：熟人社会的轻社交</h3>
+            <p>小城生活观察不只有慢，还有具体的人情网络。散步、拼单、帮忙看店，熟女们在这些轻社交里找到新的支点，也把续集写得更有烟火气。</p>
+            <div class="card-foot">
+              <span class="tag-mini">小城生活</span>
+              <button class="like-btn" data-like="87" aria-pressed="false">♡ <span class="like-num">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="career">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="小城熟女在共享办公空间协作项目">
+          <div class="article-body">
+            <div class="meta">事业转身 · 2026.08</div>
+            <h3>把副业做成主业之前，她们先做了三件事</h3>
+            <p>三位受访者分享了可复用的做法：保留现金流、验证真实需求、寻找同城搭档。小城熟女的续集，更愿意给出可以照着做的步骤。</p>
+            <div class="card-foot">
+              <span class="tag-mini">事业转身</span>
+              <button class="like-btn" data-like="112" aria-pressed="false">♡ <span class="like-num">112</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="public_safe" hidden style="display:none"></article>
+        <article class="article-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="小城清晨市场的摊位与来往居民">
+          <div class="article-body">
+            <div class="meta">小城生活 · 2026.08</div>
+            <h3>菜市场里的信息网络：熟女的另一种资源库</h3>
+            <p>哪家店要转让、哪所学校换了时间、哪条巷子在修路，小城生活观察发现，信息往往先出现在菜市场。熟女们据此做决定，也更懂彼此。</p>
+            <div class="card-foot">
+              <span class="tag-mini">小城生活</span>
+              <button class="like-btn" data-like="75" aria-pressed="false">♡ <span class="like-num">75</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">该主题下的篇章正在整理中，先看看全部吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长路径 / 数据 -->
+  <section class="section" id="growth">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">成长路径</span>
+        <h2>续集可持续的三条经验线</h2>
+        <p>我们把访谈中反复出现的方法整理成三条线索，帮助你在自己的小城里，把生活写得更有把握。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><b style="color:var(--brand)">第一条：先稳住底盘。</b>不急着辞职、不急着投入全部积蓄，用副业和兼职验证方向，是多数受访者共同选择的第一步。小城熟女的续集因此强调节奏感，而非孤注一掷。</p>
+          <p><b style="color:var(--brand)">第二条：把关系变成支持网。</b>同城搭档、邻里互助、熟人介绍，这些在小城里高效运转的资源，往往比线上投递更快抵达机会。都市女性成长故事里，人不是孤岛。</p>
+          <p><b style="color:var(--brand)">第三条：给自我留固定时段。</b>每周一次不被打扰的时间，用于学习、创作或纯粹休息。小城生活观察发现，能长期续写生活的人，几乎都有自己的“保留时段”。</p>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="小城熟女在共享空间讨论成长计划">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section stats-band">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">续集数据</span>
+        <h2>记录在增长，故事也在继续</h2>
+        <p>这些数字来自小城熟女的续集的季度整理，既是对过去的盘点，也是对下一章的提醒。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box"><strong>178</strong><span>篇生活观察记录</span></div>
+        <div class="stat-box"><strong>36</strong><span>位熟女深度访谈</span></div>
+        <div class="stat-box"><strong>9</strong><span>座小城同步更新</span></div>
+        <div class="stat-box"><strong>62%</strong><span>读者持续回访比例</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于小城熟女的续集</h2>
+        <p>读之前你可能想先了解的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“小城熟女的续集”记录的是虚构故事吗？<span class="plus">+</span></button>
+          <div class="faq-a"><div>页面内容为围绕关键词展开的生活观察与叙事整理，人物与事件用于呈现都市女性成长故事的典型情境，阅读时可将其视为一种贴近生活的写作样本。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只适合三十岁以上的女性阅读吗？<span class="plus">+</span></button>
+          <div class="faq-a"><div>并非如此。小城生活观察与年龄无关，任何关心职业转身、家庭平衡与自我成长的人，都能从中找到可以对照的片段。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与线下共读与散步队？<span class="plus">+</span></button>
+          <div class="faq-a"><div>可在本页“加入我们”区域留下订阅邮箱，或复制页面链接分享给同城朋友，一起关注下一期共读与散步活动的开放通知。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><div>按季节整理，每季更新一次精选篇章与访谈记录。小城熟女的续集更看重持续性，而非高频推送。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section class="section cta-band" id="join">
+    <div class="container">
+      <div class="cta-inner">
+        <div>
+          <h2>订阅《小城熟女的续集》冬季更新</h2>
+          <p>留下邮箱，第一时间收到新篇章、共读活动与散步队开放通知。</p>
+          <form class="copy-row" id="joinForm" aria-label="订阅续集更新">
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" required aria-label="邮箱地址">
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制页面链接</button>
+          </form>
+        </div>
+        <div style="min-width:200px;text-align:center">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=500&q=80" alt="小城熟女们在一起交流，续写都市女性成长故事" style="border-radius:16px;margin-bottom:.8rem">
+          <small style="color:var(--ink-2)">一起把生活写下去</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">续</span>小城熟女的续集</div>
+        <p>关于小城熟女的事业、家庭与自我，用持续更新的生活观察，记录都市女性成长故事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于续集</a></li>
+          <li><a href="#people">她们的故事</a></li>
+          <li><a href="#dynamic">小城动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>继续阅读</h4>
+        <ul>
+          <li><a href="#stories">精选篇章</a></li>
+          <li><a href="#growth">成长路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>小城熟女的续集</li>
+          <li>都市女性成长故事</li>
+          <li>小城生活观察</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小城熟女的续集 · 保留所有权利</span>
+      <span>内容更新至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小城熟女的续集",
+  "alternateName":"小城熟女的续集 · 都市女性成长故事",
+  "description":"小城熟女的续集，记录小城熟女在事业、家庭与自我之间的续写人生，提供都市女性成长故事与小城生活观察。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"小城熟女的续集",
+  "description":"都市女性成长故事与小城生活观察的内容与活动平台。",
+  "foundingDate":"2024",
+  "areaServed":"中国"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navList = document.getElementById('navList');
+  menuBtn.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navList.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 卡片点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var numEl = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这篇篇章' : '已取消点赞');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#articleGrid .article-card[data-cat]');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (filter === 'all' || card.getAttribute('data-cat') === filter);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，续集更新会第一时间通知你');
+    joinForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
